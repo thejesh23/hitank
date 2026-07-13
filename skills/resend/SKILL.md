@@ -2,7 +2,7 @@
 name: resend
 description: Send emails, manage domains, contacts and broadcasts via Resend API
 user-invocable: true
-argument-hint: [action or email address]
+argument-hint: "[action or email address]"
 ---
 
 # /resend

@@ -2,7 +2,7 @@
 name: intercom
 description: "Manage Intercom conversations, contacts, articles and help center via REST API"
 user-invocable: true
-argument-hint: [conversation ID or contact email]
+argument-hint: "[conversation ID or contact email]"
 ---
 
 # /intercom

@@ -2,7 +2,7 @@
 name: twilio
 description: Manage Twilio SMS, calls, phone numbers and usage via REST API
 user-invocable: true
-argument-hint: [phone number or SID]
+argument-hint: "[phone number or SID]"
 ---
 
 # /twilio

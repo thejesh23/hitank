@@ -2,7 +2,7 @@
 name: sentry
 description: Monitor and manage Sentry issues, events, releases and projects via API
 user-invocable: true
-argument-hint: [org or project slug]
+argument-hint: "[org or project slug]"
 ---
 
 # /sentry

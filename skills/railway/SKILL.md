@@ -2,7 +2,7 @@
 name: railway
 description: Manage Railway projects, services, deployments, variables, domains and volumes via GraphQL API
 user-invocable: true
-argument-hint: [project name or service]
+argument-hint: "[project name or service]"
 ---
 
 # /railway

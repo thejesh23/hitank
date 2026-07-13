@@ -2,7 +2,7 @@
 name: clickup
 description: Manage ClickUp tasks, lists, spaces, time tracking and comments via REST API
 user-invocable: true
-argument-hint: [task name or workspace]
+argument-hint: "[task name or workspace]"
 ---
 
 # /clickup

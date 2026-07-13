@@ -2,7 +2,7 @@
 name: abacatepay
 description: Manage AbacatePay payments, PIX, customers, coupons and withdrawals via REST API
 user-invocable: true
-argument-hint: [action or customer name]
+argument-hint: "[action or customer name]"
 ---
 
 # /abacatepay

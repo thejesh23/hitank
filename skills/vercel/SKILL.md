@@ -2,7 +2,7 @@
 name: vercel
 description: Manage Vercel projects, deployments, domains and environment variables via API
 user-invocable: true
-argument-hint: [project name or ID]
+argument-hint: "[project name or ID]"
 ---
 
 # /vercel

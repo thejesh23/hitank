@@ -2,7 +2,7 @@
 name: linear
 description: Manage Linear issues, projects, teams, cycles and labels via GraphQL API
 user-invocable: true
-argument-hint: [action or issue identifier]
+argument-hint: "[action or issue identifier]"
 ---
 
 # /linear

@@ -2,7 +2,7 @@
 name: firebase
 description: "Manage Firebase projects, Firestore, Auth users and Hosting via REST API"
 user-invocable: true
-argument-hint: [project ID]
+argument-hint: "[project ID]"
 ---
 
 # /firebase

@@ -2,7 +2,7 @@
 name: appsignal
 description: Monitor AppSignal apps — graphs, markers, samples and sourcemaps via REST API
 user-invocable: true
-argument-hint: [action or app id]
+argument-hint: "[action or app id]"
 ---
 
 # /appsignal

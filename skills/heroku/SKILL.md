@@ -2,7 +2,7 @@
 name: heroku
 description: Manage Heroku apps, dynos, config and deployments via Platform API
 user-invocable: true
-argument-hint: [app name or ID]
+argument-hint: "[app name or ID]"
 ---
 
 # /heroku

@@ -2,7 +2,7 @@
 name: planetscale
 description: Manage PlanetScale databases, branches, deploy requests and backups via REST API
 user-invocable: true
-argument-hint: [database name]
+argument-hint: "[database name]"
 ---
 
 # /planetscale

@@ -2,7 +2,7 @@
 name: trello
 description: Manage Trello boards, lists, cards, checklists, labels and members via REST API
 user-invocable: true
-argument-hint: [board name or card]
+argument-hint: "[board name or card]"
 ---
 
 # /trello

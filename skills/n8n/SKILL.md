@@ -2,7 +2,7 @@
 name: n8n
 description: Manage n8n workflows, executions and credentials via REST API
 user-invocable: true
-argument-hint: [workflow ID]
+argument-hint: "[workflow ID]"
 ---
 
 # /n8n

@@ -2,7 +2,7 @@
 name: hostinger
 description: Manage Hostinger domains, DNS, hosting, subscriptions and VPS via REST API
 user-invocable: true
-argument-hint: [domain name]
+argument-hint: "[domain name]"
 ---
 
 # /hostinger

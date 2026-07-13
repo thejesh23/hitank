@@ -2,7 +2,7 @@
 name: digitalocean
 description: Manage DigitalOcean droplets, domains, databases, apps and volumes via API v2
 user-invocable: true
-argument-hint: [droplet name or ID]
+argument-hint: "[droplet name or ID]"
 ---
 
 # /digitalocean

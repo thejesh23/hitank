@@ -2,7 +2,7 @@
 name: hubspot
 description: Manage HubSpot contacts, companies, deals and pipelines via CRM API
 user-invocable: true
-argument-hint: [contact name, company or deal]
+argument-hint: "[contact name, company or deal]"
 ---
 
 # /hubspot

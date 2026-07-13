@@ -2,7 +2,7 @@
 name: cloudinary
 description: Manage Cloudinary media assets, transformations and upload via REST API
 user-invocable: true
-argument-hint: [public ID or folder]
+argument-hint: "[public ID or folder]"
 ---
 
 # /cloudinary

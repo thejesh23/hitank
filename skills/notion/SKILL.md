@@ -2,7 +2,7 @@
 name: notion
 description: Manage Notion pages, databases, blocks and users via REST API
 user-invocable: true
-argument-hint: [action or page title]
+argument-hint: "[action or page title]"
 ---
 
 # /notion

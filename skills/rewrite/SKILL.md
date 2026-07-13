@@ -2,7 +2,7 @@
 name: rewrite
 description: Send SMS messages, manage templates, webhooks and API keys via Rewrite API
 user-invocable: true
-argument-hint: [action or phone number]
+argument-hint: "[action or phone number]"
 ---
 
 # /rewrite

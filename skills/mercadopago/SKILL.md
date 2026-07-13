@@ -2,7 +2,7 @@
 name: mercadopago
 description: Manage MercadoPago payments, customers and account via API
 user-invocable: true
-argument-hint: [payment ID or search query]
+argument-hint: "[payment ID or search query]"
 ---
 
 # /mercadopago

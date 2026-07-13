@@ -2,7 +2,7 @@
 name: flyio
 description: Manage Fly.io apps, machines, volumes and certificates via Machines API
 user-invocable: true
-argument-hint: [app name or machine]
+argument-hint: "[app name or machine]"
 ---
 
 # /flyio

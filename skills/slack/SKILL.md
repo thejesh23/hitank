@@ -2,7 +2,7 @@
 name: slack
 description: Manage Slack channels, messages, users, reactions and files via Bot API
 user-invocable: true
-argument-hint: [action or channel name]
+argument-hint: "[action or channel name]"
 ---
 
 # /slack

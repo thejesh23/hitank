@@ -2,7 +2,7 @@
 name: discord
 description: Manage Discord servers, channels, messages and members via Bot API
 user-invocable: true
-argument-hint: [server name or channel]
+argument-hint: "[server name or channel]"
 ---
 
 # /discord

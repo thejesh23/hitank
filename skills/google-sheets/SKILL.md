@@ -2,7 +2,7 @@
 name: google-sheets
 description: Read and write data on Google Sheets
 user-invocable: true
-argument-hint: [Spreadsheet URL]
+argument-hint: "[Spreadsheet URL]"
 ---
 
 # /google-sheets

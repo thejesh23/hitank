@@ -2,7 +2,7 @@
 name: supabase
 description: Manage Supabase projects, edge functions, secrets and API keys via Management API
 user-invocable: true
-argument-hint: [project ref or name]
+argument-hint: "[project ref or name]"
 ---
 
 # /supabase

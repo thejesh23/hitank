@@ -2,7 +2,7 @@
 name: datadog
 description: Monitor infrastructure, query metrics, manage monitors and events via Datadog API
 user-invocable: true
-argument-hint: [monitor ID or metric name]
+argument-hint: "[monitor ID or metric name]"
 ---
 
 # /datadog

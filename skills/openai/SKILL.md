@@ -2,7 +2,7 @@
 name: openai
 description: Manage OpenAI models, assistants, files and usage via REST API
 user-invocable: true
-argument-hint: [model or assistant ID]
+argument-hint: "[model or assistant ID]"
 ---
 
 # /openai

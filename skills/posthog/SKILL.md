@@ -2,7 +2,7 @@
 name: posthog
 description: Manage PostHog projects, events, feature flags and insights via API
 user-invocable: true
-argument-hint: [project ID or event name]
+argument-hint: "[project ID or event name]"
 ---
 
 # /posthog

@@ -2,7 +2,7 @@
 name: jira
 description: Manage Jira issues, projects, sprints and boards via REST API
 user-invocable: true
-argument-hint: [project key or issue key]
+argument-hint: "[project key or issue key]"
 ---
 
 # /jira

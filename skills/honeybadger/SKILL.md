@@ -2,7 +2,7 @@
 name: honeybadger
 description: Monitor errors, uptime and deployments on Honeybadger
 user-invocable: true
-argument-hint: [project name or ID]
+argument-hint: "[project name or ID]"
 ---
 
 # /honeybadger

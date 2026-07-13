@@ -2,7 +2,7 @@
 name: x
 description: "Post and manage tweets on X (formerly Twitter) via API v2"
 user-invocable: true
-argument-hint: [tweet text or ID]
+argument-hint: "[tweet text or ID]"
 ---
 
 # /x

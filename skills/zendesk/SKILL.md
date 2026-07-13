@@ -2,7 +2,7 @@
 name: zendesk
 description: Manage Zendesk tickets, users, organizations and knowledge base via REST API
 user-invocable: true
-argument-hint: [ticket ID or search query]
+argument-hint: "[ticket ID or search query]"
 ---
 
 # /zendesk

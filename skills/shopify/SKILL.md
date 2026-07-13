@@ -2,7 +2,7 @@
 name: shopify
 description: Manage Shopify products, orders, customers, inventory and collections via Admin API
 user-invocable: true
-argument-hint: [action or product title]
+argument-hint: "[action or product title]"
 ---
 
 # /shopify

@@ -2,7 +2,7 @@
 name: cloudflare
 description: Manage Cloudflare zones, DNS records, Workers, Pages and cache via API
 user-invocable: true
-argument-hint: [zone name or account ID]
+argument-hint: "[zone name or account ID]"
 ---
 
 # /cloudflare

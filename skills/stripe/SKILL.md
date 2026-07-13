@@ -2,7 +2,7 @@
 name: stripe
 description: Manage Stripe payments, customers, subscriptions, invoices and products via REST API
 user-invocable: true
-argument-hint: [action or customer email]
+argument-hint: "[action or customer email]"
 ---
 
 # /stripe
